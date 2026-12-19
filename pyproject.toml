@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sga-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of symplectic group-algebra quantum LDPC codes beyond the CSS barrier"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["sga_lab"]
